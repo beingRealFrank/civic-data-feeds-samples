@@ -4,15 +4,17 @@ description: "Open federal and public-sector tenders from Alberta buyers on Cana
 ---
 # Open Canadian government tenders from buyers in Alberta
 
-26 notices from buyers located in Alberta are open on CanadaBuys; the 25 newest are shown. Refreshed 2026-11-17.
+28 notices from buyers located in Alberta are open on CanadaBuys; the 25 newest are shown. Refreshed 2026-12-18.
 
 | Published | Title | Buyer | Closes | Notice |
 |---|---|---|---|---|
-| 2026-11-16 | Government of Canada Building Renovation Steinbach, Manitoba | Royal Canadian Mounted Police (RCMP) | 2026-11-27 |  |
-| 2026-11-05 | Office Furniture: Categories 1, 2,3,5 and 6 Jasper National Park | Parks Canada Agency (PC) | 2026-11-19 |  |
+| 2026-12-08 | SOA Laboratory Analytical Services, CFB Edmonton, Alberta | Defence Construction Canada - Western Region | 2027-01-19 | [link](https://www.merx.com/public/solicitations/4241177984/abstract?language=EN) |
+| 2026-12-03 | APN - General-Purpose Office Building (MDB) CFB Edmonton, Alberta | Defence Construction Canada - Western Region | 2027-02-01 | [link](https://www.merx.com/public/solicitations/4234675614/abstract?language=EN) |
+| 2026-12-03 | Annual Inspection of Fire Alarm, Fire Protection and Life Safety Systems of RCMP buildings in Manitoba | Royal Canadian Mounted Police (RCMP) | 2026-12-29 |  |
+| 2026-11-20 | Fire Alarm System Inspection and Maintenance, various locations Alberta | Royal Canadian Mounted Police (RCMP) | 2026-12-18 |  |
+| 2026-11-17 | APN - FACILITY MAINTENANCE SUPPORT SERVICES, 15 WING MOOSE JAW, SASKATCHEWAN | Defence Construction Canada - Western Region | 2027-01-17 | [link](https://www.merx.com/public/solicitations/4201169508/abstract?language=EN) |
 | 2026-10-23 | APN - Ramp B East Replacement Project 15 Wing, Moose Jaw, SK | Defence Construction Canada - Western Region | 2026-12-23 | [link](https://www.merx.com/public/solicitations/4150255753/abstract?language=EN) |
-| 2026-10-14 | Generator Inspection & Maintenance Services, various locations, Nunavut | Royal Canadian Mounted Police (RCMP) | 2026-11-20 |  |
-| 2026-09-23 | APN - BASE JANITORIAL SERVICES CFB SHILO, MANITOBA | Defence Construction Canada - Western Region | 2026-11-23 | [link](https://www.merx.com/public/solicitations/4101691609/abstract?language=EN) |
+| 2026-10-14 | Generator Inspection & Maintenance Services, various locations, Nunavut | Royal Canadian Mounted Police (RCMP) | 2026-12-18 |  |
 | 2026-08-27 | General Contractor Source List for Quick Response Tenders (QRT) – CFB Edmonton | Defence Construction Canada - Western Region | 2029-08-26 | [link](https://www.merx.com/public/solicitations/4071916173/abstract?language=EN) |
 | 2026-02-26 | Underground Civil Contractors Source List for QRT - Edmonton | Defence Construction Canada - Western Region | 2029-05-06 | [link](https://www.merx.com/public/solicitations/3859291665/abstract?language=EN) |
 | 2026-02-02 | Civil Contractors Source List for Quick Response Tenders, 15 Wing Moose Jaw, SK | Defence Construction Canada - Western Region | 2029-04-22 | [link](https://www.merx.com/public/solicitations/3825969355/abstract?language=EN) |
@@ -31,8 +33,6 @@ description: "Open federal and public-sector tenders from Alberta buyers on Cana
 | 2025-11-27 | Mechanical Contractors Source List for Quick Response Tenders – CFB Edmonton, AB | Defence Construction Canada - Western Region | 2029-02-24 | [link](https://www.merx.com/public/solicitations/3743862159/abstract?language=EN) |
 | 2025-11-26 | Electrical Contractors Source List for Quick Response Tenders – CFB Edmonton, AB | Defence Construction Canada - Western Region | 2029-03-02 | [link](https://www.merx.com/public/solicitations/3742424221/abstract?language=EN) |
 | 2025-10-23 | General Contractors Quick Response Tender Source List, 17 Wing Detachment DN, SK | Defence Construction Canada - Western Region | 2029-01-07 | [link](https://www.merx.com/public/solicitations/3643088760/abstract?language=EN) |
-| 2025-08-12 | Request for Expression of Interest for 25KV High Voltage Lines Replacement DCFI | Defence Construction Canada - Western Region | 2025-08-26 | [link](https://www.merx.com/public/solicitations/3559435716/abstract?language=EN) |
-| 2025-07-31 | Retender - TSPS Customer Relationship Manager (CRM) Specialist | Canada Energy Regulator (CER) | 2025-08-26 |  |
 
 [Download CSV](open-tenders-alberta.csv) · [All weekly slices](../index.md)
 

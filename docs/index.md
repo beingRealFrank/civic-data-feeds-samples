@@ -1,11 +1,11 @@
 # Public records, as clean data
 
-Weekly samples from four Apify Actors by Frank Gilroy. Last refreshed 2026-11-17. Each page shows a small slice; the Actors return full, filtered feeds.
+Weekly samples from four Apify Actors by Frank Gilroy. Last refreshed 2026-12-18. Each page shows a small slice; the Actors return full, filtered feeds.
 
-- [New IT services tenders in the EU and UK](public-tenders-monitor/index.md): refreshed weekly
-- [Federal grant opportunities posted in the last 14 days](us-grants-monitor/index.md): refreshed weekly
-- [Planned US solar and battery projects, 50 MW and up](us-power-plant-pipeline/index.md): refreshed weekly
-- [Canadian government tenders published this week](canadabuys-tenders-monitor/index.md): refreshed weekly
+- [New IT services tenders in the EU and UK](public-tenders-monitor/index.md): 17 rows, refreshed 2026-12-18
+- [Federal grant opportunities posted in the last 14 days](us-grants-monitor/index.md): 19 rows, refreshed 2026-12-18
+- [Planned US solar and battery projects, 50 MW and up](us-power-plant-pipeline/index.md): 12 rows, refreshed 2026-12-18
+- [Canadian government tenders published this week](canadabuys-tenders-monitor/index.md): 19 rows, refreshed 2026-12-18
 
 ## Guides
 - [Get EU tender notices from TED as JSON or CSV](guides/ted-tenders-api-csv.md)
@@ -26,6 +26,9 @@ Weekly samples from four Apify Actors by Frank Gilroy. Last refreshed 2026-11-17
 - [EIA-860M canceled, postponed and retired generators](guides/eia-860m-canceled-retired-generators.md)
 - [TED publication numbers and notice links](guides/ted-notice-links-and-publication-numbers.md)
 - [TED notice pages return HTTP 202 with an empty body](guides/ted-notice-page-http-202-waf-challenge.md)
+
+## Automate it
+- [n8n workflows: new tenders, grants and power projects to Slack](https://github.com/beingRealFrank/civic-data-feeds-workflows)
 
 ## Weekly data slices
 - [All slices: EU IT tenders by country, US grants by agency, Canadian tenders by province, planned US batteries by state](slices/index.md)

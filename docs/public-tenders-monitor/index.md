@@ -1,28 +1,28 @@
 # New IT services tenders in the EU and UK
 
-Open competitions in CPV division 72 (IT services) published in the last 7 days, from TED, Find a Tender and Contracts Finder. Refreshed 2026-11-16; 17 rows shown.
+Open competitions in CPV division 72 (IT services) published in the last 7 days, from TED, Find a Tender and Contracts Finder. Refreshed 2026-12-18; 17 rows shown.
 
 [Run this yourself or get the full, filtered feed: public-tenders-monitor on Apify](https://apify.com/civic_data_feeds/public-tenders-monitor)
 
 | publishedDate | title | buyerName | buyerCountry | estimatedValue | currency | deadline | url |
 |---|---|---|---|---|---|---|---|
-| 2026-11-09 | Luxembourg – Computer-related services – Call for Tenders for the selection of Artificial Intelligence Gigafactory Consortia and the establi | European High-Performance Computing Joint Undertaking | LU | 10000000000 | EUR | 2026-12-03 | [link](https://ted.europa.eu/en/notice/-/detail/775149-2026) |
-| 2026-11-09 | Spain – Medical software development services – Contratación de los Servicios de Desarrollo, Implantación, Soporte y Mantenimiento de la nue | Dirección General de Planificación Económica | ES | 813692.65 | EUR | 2026-12-09 | [link](https://ted.europa.eu/en/notice/-/detail/775182-2026) |
-| 2026-11-09 | Poland – Software package utilities – Zakup wsparcia producenta, w tym subskrypcji, na rozwiązania IT dla Urzędu Regulacji Energetyki. | Urząd Regulacji Energetyki | PL |  |  | 2026-11-12 | [link](https://ted.europa.eu/en/notice/-/detail/775185-2026) |
-| 2026-11-09 | Poland – Medical software package – Zakup oprogramowania systemu planowania radioterapii do celów edukacyjnych dla 10 jednoczasowych użytkow | Narodowy Instytut Onkologii im. Marii Skłodowskiej-Curie - Państwowy Instytut Badawczy Oddział w Gliwicach | PL | 1626000 | PLN | 2026-12-07 | [link](https://ted.europa.eu/en/notice/-/detail/775192-2026) |
-| 2026-11-09 | Portugal – Software programming and consultancy services – CP 09/IFAP/2026 | Instituto de Financiamento da Agricultura e Pescas, IP | PT | 372750 | EUR | 2026-12-04 | [link](https://ted.europa.eu/en/notice/-/detail/775228-2026) |
-| 2026-11-09 | Germany – Data-processing machines (hardware) – Beschaffung von IT-Leistungen für die Netzwerk Universitätsmedizin NUM GmbH (Lose 1 bis 3) | Netzwerk Universitätsmedizin NUM GmbH | DE |  |  | 2026-12-07 | [link](https://ted.europa.eu/en/notice/-/detail/775260-2026) |
-| 2026-11-09 | Spain – Custom software development services – Servicio de diseño, desarrollo e implementación de sistemas de gestión de información del Cen | Dirección General de Biodiversidad, Bosques y Desertificación | ES | 1619856.19 | EUR | 2026-12-08 | [link](https://ted.europa.eu/en/notice/-/detail/775366-2026) |
-| 2026-11-09 | France – Computer archiving services – Numérisation des objets de collection et documents conservés aux Archives et au Musée Français de la  | Conseil Départemental de l'Essonne | FR | 280000 | EUR | 2026-11-23 | [link](https://ted.europa.eu/en/notice/-/detail/775389-2026) |
-| 2026-11-09 | Germany – IT services: consulting, software development, Internet and support – App zur Unterstützung eines gesunden Lebensstils von erwachs | DAK-Gesundheit | DE |  |  | 2026-11-24 | [link](https://ted.europa.eu/en/notice/-/detail/775441-2026) |
-| 2026-11-16 | DPP2617 - Joint Emergency Services Group (JESG) Emergency Services Network (ESN) Senior Responsible Owner Support Officer | Police and Crime Commissioner for Dyfed-Powys | GB | 144000 | GBP | 2026-12-07 | [link](https://www.find-tender.service.gov.uk/Notice/108684-2026) |
-| 2026-11-16 | Secondary Maritime Broadband Solution | Trinity House | GB | 47000 | GBP | 2026-11-26 | [link](https://www.find-tender.service.gov.uk/Notice/108572-2026) |
-| 2026-11-16 | (ITT) Provision of an English, Maths and Optional Digital Skills Initial Assessment Platform | New College Swindon | GB | 150000 | GBP | 2026-12-14 | [link](https://www.find-tender.service.gov.uk/Notice/108418-2026) |
-| 2026-11-16 | Civic Centre CCTV | City & County of Swansea | GB | 40000 | GBP | 2026-12-11 | [link](https://www.find-tender.service.gov.uk/Notice/108305-2026) |
-| 2026-11-13 | T166 - Design, Installation, Commissioning and Maintenance of a Sludge Logging System | Northern Ireland Water | GB | 5270000 | GBP |  | [link](https://www.find-tender.service.gov.uk/Notice/108233-2026) |
-| 2026-11-13 | Managed Detection and Response (MDR) Service | THE CAMBRIDGE HOUSING SOCIETY LTD | GB | 140000 | GBP | 2026-12-09 | [link](https://www.find-tender.service.gov.uk/Notice/108226-2026) |
-| 2026-11-13 | Glasgow Business Growth Framework - Phase 4 | Glasgow City Council | GB | 3800000 | GBP | 2026-12-15 | [link](https://www.find-tender.service.gov.uk/Notice/108199-2026) |
-| 2026-11-13 | Dynamic Market for Services | PEABODY TRUST | GB |  |  |  | [link](https://www.find-tender.service.gov.uk/Notice/108170-2026) |
+| 2026-12-11 | Norway – IT services: consulting, software development, Internet and support – Swift Service Bureau services | NORGES BANK | NO | 25000000 | NOK |  | [link](https://ted.europa.eu/en/notice/-/detail/860781-2026) |
+| 2026-12-11 | Czechia – Software support services – Podpora infrastruktury DC a RP VZP ČR v letech 2027 - 2031 | VŠEOBECNÁ ZDRAVOTNÍ POJIŠŤOVNA ČESKÉ REPUBLIKY | CZ |  |  | 2027-01-18 | [link](https://ted.europa.eu/en/notice/-/detail/860799-2026) |
+| 2026-12-11 | Poland – Medical software package – Dostawa, wdrożenie i integracja systemu CIS wraz z komponentem AI, zakup sprzętu komputerowego oraz syst | Uniwersytecki Szpital Kliniczny w Poznaniu | PL |  |  | 2026-12-29 | [link](https://ted.europa.eu/en/notice/-/detail/860807-2026) |
+| 2026-12-11 | Poland – Technical computer support services – Świadczenie usługi wsparcia technicznego dla licencji bazy danych | Wojskowy Instytut Medyczny – Państwowy Instytut Badawczy | PL |  |  | 2026-12-21 | [link](https://ted.europa.eu/en/notice/-/detail/860808-2026) |
+| 2026-12-11 | Germany – Medical software development services – Interessenbekundung gem. § 38 Abs, 4 VgV I Vergabe Hit 2.0 - Klinische Bedienkonsole für I | Universitätsklinikum Heidelberg AöR | DE | 1 | EUR |  | [link](https://ted.europa.eu/en/notice/-/detail/860831-2026) |
+| 2026-12-11 | Poland – Construction work – "System sprzedaży biletów i informacji pasażerskiej dla Miasta Koszalina" | ZARZĄD DRÓG I TRANSPORTU W KOSZALINIE | PL |  |  | 2027-01-29 | [link](https://ted.europa.eu/en/notice/-/detail/860875-2026) |
+| 2026-12-11 | Croatia – Software development services – Nabava usluge održavanja i nadogradnje sustava za e-izravnu naplatu i digitalizaciju poslovnih pro | Hrvatske vode, pravna osoba za upravljanje vodama | HR | 370000 | EUR | 2027-01-11 | [link](https://ted.europa.eu/en/notice/-/detail/860888-2026) |
+| 2026-12-11 | Germany – Software programming and consultancy services – Rahmenvereinbarung für digitale Forensik und Incident-Response | Kassenärztliche Bundesvereinigung K.d.ö.R. | DE |  |  | 2027-01-21 | [link](https://ted.europa.eu/en/notice/-/detail/860921-2026) |
+| 2026-12-11 | Germany – Software supply services – Simulation von Cyber-Angriffen - Zunächst als Phishing mit Meldebutton in MS Outlook | KfW Bankengruppe | DE |  |  | 2027-01-25 | [link](https://ted.europa.eu/en/notice/-/detail/860947-2026) |
+| 2026-12-18 | Strategic Technology Services Partner | United Kingdom National Nuclear Laboratory | GB | 10000000 | GBP | 2027-01-25 | [link](https://www.find-tender.service.gov.uk/Notice/120539-2026) |
+| 2026-12-18 | Managed ICT Service Partner | The City of Edinburgh Council | GB |  |  | 2027-01-27 | [link](https://www.find-tender.service.gov.uk/Notice/120483-2026) |
+| 2026-12-18 | AI Triage and Care Navigation: NHS App Programme Procurement | NHS Central East Integrated Care Board | GB | 400000 | GBP | 2027-01-25 | [link](https://www.find-tender.service.gov.uk/Notice/120460-2026) |
+| 2026-12-18 | Microsoft Fabric Implementation and Data Platform Transition Support | CalMac Ferries Limited | GB | 1798000 | GBP | 2027-01-29 | [link](https://www.find-tender.service.gov.uk/Notice/120420-2026) |
+| 2026-12-18 | New Treasury Management System | THAMES WATER UTILITIES LIMITED | GB | 3000000 | GBP |  | [link](https://www.find-tender.service.gov.uk/Notice/120410-2026) |
+| 2026-12-18 | Healthy Lifestyle Digital Rewards Programme | London Borough of Hounslow | GB | 180000 | GBP | 2027-01-25 | [link](https://www.find-tender.service.gov.uk/Notice/120253-2026) |
+| 2026-12-18 | EEP Data Pipeline and Dashboards | YOUTH SPORT TRUST | GB | 280000 | GBP | 2027-01-29 | [link](https://www.find-tender.service.gov.uk/Notice/120234-2026) |
+| 2026-12-18 | Managed ICT Service Partner | The City of Edinburgh Council | GB |  |  | 2027-01-27 | [link](https://www.find-tender.service.gov.uk/Notice/120224-2026) |
 
 [Download CSV](latest.csv) · [All samples](../index.md)
 
