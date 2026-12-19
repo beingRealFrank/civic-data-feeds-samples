@@ -4,16 +4,10 @@ description: "New IT services (CPV 72) tenders published in Spain in the last 7 
 ---
 # IT services tenders in Spain: new this week
 
-67 open competitions in CPV division 72 (IT services) were published by buyers in Spain since 2026-12-11; the newest 25 are shown. Refreshed 2026-12-18.
+61 open competitions in CPV division 72 (IT services) were published by buyers in Spain since 2026-12-12; the newest 25 are shown. Refreshed 2026-12-19.
 
 | Published | Title | Buyer | Deadline | Value | Notice |
 |---|---|---|---|---|---|
-| 2026-12-11 | Spain – IT services: consulting, software development, Internet and support – Prestación del servicio de soporte y mante | Consejo de Gobierno Insular del Cabildo Insular de Tenerife | 2027-01-18 |  | [link](https://ted.europa.eu/en/notice/-/detail/861024-2026) |
-| 2026-12-11 | Spain – Computer-related services – Mantenimiento, soporte y evolución de los sistemas de información de Ordenación Sani | Dirección General de Telecomunicaciones y Digitalización | 2027-01-11 | 10223947.33 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/861229-2026) |
-| 2026-12-11 | Spain – Software maintenance and repair services – Servicios de soporte, mantenimiento y evolución del sistema de gestió | Consellería de Sanidad | 2027-01-11 | 1271961.60 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/861408-2026) |
-| 2026-12-11 | Spain – IT services: consulting, software development, Internet and support – Servicio de asistencia técnica de aplicaci | AGENCIA ANDALUZA DE LA ENERGIA | 2027-01-08 | 419823.32 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/863107-2026) |
-| 2026-12-11 | Spain – Data-processing services – Servicio de tratamiento de datos, gestión documental y apoyo administrativo para el S | Servicio Español para la Internacionalización de la Educación (SEPIE) | 2027-01-04 |  | [link](https://ted.europa.eu/en/notice/-/detail/863758-2026) |
-| 2026-12-11 | Spain – Computer facilities management services – Prestación de un servicio integral de administración, operación, monit | Jefatura de Asuntos Económicos de la Guardia Civil | 2027-01-18 |  | [link](https://ted.europa.eu/en/notice/-/detail/864000-2026) |
 | 2026-12-14 | Spain – Information technology services – Servicio de gestion integral de servicios y proyectos del plan estratégico - E | Comité de Contratación del Instituto de Crédito Oficial (ICO) | 2027-01-29 |  | [link](https://ted.europa.eu/en/notice/-/detail/864576-2026) |
 | 2026-12-14 | Spain – Servers – Renovación de la plataforma gestionada de Base de datos ORACLE | LANTIK - LANTIK | 2027-01-14 |  | [link](https://ted.europa.eu/en/notice/-/detail/864919-2026) |
 | 2026-12-14 | Spain – IT services: consulting, software development, Internet and support – SCS-2026-6: Technical Data Analytics Offic | Servei Català de la Salut (CatSalut) | 2026-06-11 |  | [link](https://ted.europa.eu/en/notice/-/detail/865164-2026) |
@@ -33,6 +27,12 @@ description: "New IT services (CPV 72) tenders published in Spain in the last 7 
 | 2026-12-14 | Spain – Project management consultancy services – Servicios para la definición, desarrollo, coordinación y seguimiento d | Gobierno Vasco - Cultura y Política Lingüística | 2027-01-28 | 1033058 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/868118-2026) |
 | 2026-12-15 | Spain – System quality assurance assessment and review services – Estudio de la calidad percibida e investigación de mer | Eusko Trenbideak Ferrocarriles Vascos, S.A. - EuskoTrenbideak FFCC Vascos, S.A.U. | 2027-01-21 |  | [link](https://ted.europa.eu/en/notice/-/detail/868579-2026) |
 | 2026-12-15 | Spain – Computer support and consultancy services – SERVICIOS PARA LA CREACIÓN, IMPLANTACIÓN, OPERACIÓN, SUPERVISIÓN, CO | CANAL DE ISABEL II, S.A., M.P. | 2027-01-29 | 2585544 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/868752-2026) |
+| 2026-12-15 | Spain – Technical support services – Servicio de mantenimiento de la Iniciativa Connecta VLCi | Junta de Gobierno del Ajuntament de València | 2027-01-18 |  | [link](https://ted.europa.eu/en/notice/-/detail/869936-2026) |
+| 2026-12-15 | Spain – Computer support and consultancy services – La contratación de un servicio de apoyo a la gestión de diversas inf | Consejería de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León | 2027-01-15 |  | [link](https://ted.europa.eu/en/notice/-/detail/870493-2026) |
+| 2026-12-16 | Spain – Software maintenance and repair services – Servicios de soporte, implantación y gestión de proyectos de sistemas | Servicio Gallego de Salud | 2027-01-15 | 1886976 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/870592-2026) |
+| 2026-12-16 | Spain – Database services – 2026SI0194AC - Servicios de derecho de uso de base de datos para Barcelona de Serveis Munici | Barcelona de Serveis Municipals SA | 2027-01-18 |  | [link](https://ted.europa.eu/en/notice/-/detail/870771-2026) |
+| 2026-12-16 | Spain – Data storage services – Carga de datos nuevos y modificaciones de la red fibra óptica en herramienta GIS de la s | Administrador de Infraestructuras Ferroviarias | 2027-01-18 | 716260 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/870873-2026) |
+| 2026-12-16 | Spain – Software development services – Servicio de desarrollo e implantación del nuevo libro estadístico de Ferrocarril | Ferrocarrils de la Generalitat de Catalunya | 2027-01-18 |  | [link](https://ted.europa.eu/en/notice/-/detail/870979-2026) |
 
 [Download CSV](it-services-spain.csv) · [All weekly slices](../index.md)
 

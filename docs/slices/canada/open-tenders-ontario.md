@@ -4,11 +4,21 @@ description: "Open federal and public-sector tenders from Ontario buyers on Cana
 ---
 # Open Canadian government tenders from buyers in Ontario
 
-243 notices from buyers located in Ontario are open on CanadaBuys; the 25 newest are shown. Refreshed 2026-12-18.
+240 notices from buyers located in Ontario are open on CanadaBuys; the 25 newest are shown. Refreshed 2026-12-19.
 
 | Published | Title | Buyer | Closes | Notice |
 |---|---|---|---|---|
 | 2026-12-18 | W2485 - CERIO | Shared Services Canada | 2027-01-06 |  |
+| 2026-12-18 | Small enterprise-grade multi-copter platforms | National Research Council of Canada (NRC) | 2027-01-13 |  |
+| 2026-12-18 | Phone Booths for Statistics Canada | Statistics Canada (StatCan) | 2027-01-04 |  |
+| 2026-12-18 | Mental Health Advisory, Navigation and Capacity Building Pilot for Consular Operations | Department of Foreign Affairs, Trade and Development (GAC) | 2027-01-02 |  |
+| 2026-12-18 | Community Residential Facility (CRF) – YWCA Regina Family Reunification | Correctional Service of Canada (CSC) | 2027-01-04 |  |
+| 2026-12-18 | Education Services Atlantic  | Correctional Service of Canada (CSC) | 2027-01-05 |  |
+| 2026-12-18 | Security Guard Services for Suffield Research Centre | Department of National Defence (DND) | 2027-01-13 |  |
+| 2026-12-18 | RFP - TBIPS - Tier 1 - R000219114 - OpenStack - Technology Architect - Level 3 - SSC | Shared Services Canada (SSC) | 2027-01-25 |  |
+| 2026-12-18 | Braking Assemblies - Advance Exchange  | Department of National Defence (DND) | 2026-12-29 |  |
+| 2026-12-18 | Source List – Commissioning Services | Defence Construction Canada / Construction de Défense Canada | 2027-02-03 | [link](https://www.merx.com/public/solicitations/4255617674/abstract?language=EN) |
+| 2026-12-18 | VRR992601, Source List for Consulting Services in Water Sampling and Monitoring | Defence Construction Canada / Construction de Défense Canada | 2027-02-09 | [link](https://www.merx.com/public/solicitations/4221406619/abstract?language=EN) |
 | 2026-12-17 | 2BP6-214219 - In Car Printers for the Royal Canadian Mounted Police | Shared Services Canada | 2027-02-01 |  |
 | 2026-12-17 | NAVPILOT Systems | Department of National Defence (DND) | 2027-01-08 |  |
 | 2026-12-17 | E60HN-16ELEC – Stream 2 - 4.13 RF/M Parts and components  | Department of Industry (ISED) | 2027-01-04 |  |
@@ -23,16 +33,6 @@ description: "Open federal and public-sector tenders from Ontario buyers on Cana
 | 2026-12-17 | MDB - NORAD Northern Basing Infrastructure FOL Inuvik | Defence Construction Canada / Construction de Défense Canada | 2027-02-05 | [link](https://www.merx.com/public/solicitations/4026496152/abstract?language=EN) |
 | 2026-12-16 | RFQ – Synology hardware for CRCC | Shared Services Canada | 2027-01-05 |  |
 | 2026-12-16 | Long-Endurance Electric Fixed-Wing VTOL Remotely Piloted Aircraft System (RPAS) | National Research Council of Canada (NRC) | 2027-01-15 |  |
-| 2026-12-16 | Autonomous Depth Assessment System (ADAS) | Department of National Defence (DND) | 2027-01-28 |  |
-| 2026-12-16 | NISO Tactical Operations Dry suits and Repair Kits | Royal Canadian Mounted Police (RCMP) | 2027-01-27 |  |
-| 2026-12-16 | CAT 2, 3 and 5 Office Furniture | Department of Justice (JUS) | 2027-01-06 |  |
-| 2026-12-16 | Height Adjustable Work Surfaces Workspaces Supply Arrangement - E60PQ-140003/D, Category 2 | Office of the Auditor General (OAG) | 2027-01-14 |  |
-| 2026-12-16 | Supply and Installation of an Overhead Security Netting System | Correctional Service of Canada (CSC) | 2027-01-04 |  |
-| 2026-12-15 | 2BP6-216795 - Secure Multifunction Desktop Network Printers for DND | Shared Services Canada | 2027-01-06 |  |
-| 2026-12-15 | VMware Cloud Foundation for CATSA | Shared Services Canada | 2026-12-21 |  |
-| 2026-12-15 | Stage 2 - Greenwich Photovoltaic (PV) solar systems, Prince Edward Island National Park | Parks Canada Agency (PC) | 2026-12-22 |  |
-| 2026-12-15 | Fence Disturbance Detection System (FDS) Replacement | Correctional Service of Canada (CSC) | 2027-01-28 |  |
-| 2026-12-15 | Snowshoe Bindings | Department of National Defence (DND) | 2027-01-26 |  |
 
 [Download CSV](open-tenders-ontario.csv) · [All weekly slices](../index.md)
 

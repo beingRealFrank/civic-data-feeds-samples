@@ -4,7 +4,7 @@ description: "Open USDA grant opportunities on Grants.gov sorted by closing date
 ---
 # Open USDA grant opportunities: nearest deadlines first
 
-16 USDA opportunities are posted and open on Grants.gov; the 16 closing soonest are shown. Refreshed 2026-12-18.
+16 USDA opportunities are posted and open on Grants.gov; the 16 closing soonest are shown. Refreshed 2026-12-19.
 
 | Closes | Number | Title | Agency | Opened | Notice |
 |---|---|---|---|---|---|

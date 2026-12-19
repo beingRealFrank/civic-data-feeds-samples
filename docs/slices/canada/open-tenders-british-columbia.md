@@ -4,7 +4,7 @@ description: "Open federal and public-sector tenders from British Columbia buyer
 ---
 # Open Canadian government tenders from buyers in British Columbia
 
-13 notices from buyers located in British Columbia are open on CanadaBuys; the 13 newest are shown. Refreshed 2026-12-18.
+13 notices from buyers located in British Columbia are open on CanadaBuys; the 13 newest are shown. Refreshed 2026-12-19.
 
 | Published | Title | Buyer | Closes | Notice |
 |---|---|---|---|---|

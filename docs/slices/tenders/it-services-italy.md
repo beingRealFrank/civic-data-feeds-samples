@@ -4,16 +4,10 @@ description: "New IT services (CPV 72) tenders published in Italy in the last 7 
 ---
 # IT services tenders in Italy: new this week
 
-25 open competitions in CPV division 72 (IT services) were published by buyers in Italy since 2026-12-11; the newest 25 are shown. Refreshed 2026-12-18.
+19 open competitions in CPV division 72 (IT services) were published by buyers in Italy since 2026-12-12; the newest 19 are shown. Refreshed 2026-12-19.
 
 | Published | Title | Buyer | Deadline | Value | Notice |
 |---|---|---|---|---|---|
-| 2026-12-11 | Italy – IT services: consulting, software development, Internet and support – Procedura di gara aperta per l’affidamento | Università degli Studi del Molise | 2027-01-19 | 516393.44 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/861006-2026) |
-| 2026-12-11 | Italy – Data-processing services – Servizio di ricezione ed elaborazione delle ricette con l'acquisizione ottica delle i | Azienda Sanitaria Provinciale di Agrigento | 2027-01-20 | 1261125.00 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/861168-2026) |
-| 2026-12-11 | Italy – Application service providers – Procedura aperta per la stipula di una convenzione della durata di 48 mesi per l | ESTAR - Ente di Supporto Tecnico Amministrativo Regionale | 2027-01-29 | 1092000.00 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/863292-2026) |
-| 2026-12-11 | Italy – Systems and technical consultancy services – PROCEDURA APERTA AI SENSI ART. 71 DEL D.LGS. N. 36/2023 PER AFFIDAM | UNIONCAMERE NAZIONALE | 2027-01-21 | 2533333.33 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/863370-2026) |
-| 2026-12-11 | Italy – Technical computer support services – Verifica con il mercato di riferimento della sussistenza di ulteriori oper | AZIENDA SANITARIA PROVINCIALE DI RAGUSA |  | 688500.00 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/863417-2026) |
-| 2026-12-11 | Italy – Software supply services – ACQUISTI: AFFIDAMENTO DEL SERVIZIO DI MESSA A DISPOSIZIONE DI UNA PIATTAFORMA INTEGRA | INVITALIA Agenzia nazionale per l’attrazione degli investimenti e lo sviluppo d’impresa SpA | 2026-12-21 | 2940000.00 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/863531-2026) |
 | 2026-12-14 | Italy – Database services – Fornitura di accessi a banche dati on line per il supporto strategico in ambito ICT per INAI | CONSIP SPA | 2027-01-26 | 4089600.00 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/864508-2026) |
 | 2026-12-14 | Italy – Data supply services – Copernicus Land Monitoring Service - Operation of global bio-geophysical terrestrial vari | European Commission, DG JRC - Joint Research Centre | 2027-01-11 | 7000000 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/864670-2026) |
 | 2026-12-14 | Italy – System and support services – Alfa_Manutenzione e Sviluppo di Sistemi di Automazione Hardware e Software, Sistem | ALFA S.R.L. | 2027-01-28 | 1875390.66 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/865904-2026) |

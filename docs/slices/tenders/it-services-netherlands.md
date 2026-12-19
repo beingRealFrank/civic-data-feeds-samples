@@ -4,12 +4,10 @@ description: "New IT services (CPV 72) tenders published in Netherlands in the l
 ---
 # IT services tenders in Netherlands: new this week
 
-23 open competitions in CPV division 72 (IT services) were published by buyers in Netherlands since 2026-12-11; the newest 23 are shown. Refreshed 2026-12-18.
+21 open competitions in CPV division 72 (IT services) were published by buyers in Netherlands since 2026-12-12; the newest 21 are shown. Refreshed 2026-12-19.
 
 | Published | Title | Buyer | Deadline | Value | Notice |
 |---|---|---|---|---|---|
-| 2026-12-11 | Netherlands – Software implementation services – Modernisering Applicatielandschap (MALS) | Ministerie van Sociale Zaken en Werkgelegenheid | 2027-01-20 | 33000000 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/861812-2026) |
-| 2026-12-11 | Netherlands – Computer-related management services – Outsourcing IT-Infrastructuur en beheerdiensten GGD Gelderland Zuid | GGD Gelderland-Zuid |  | 5870000.0 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/863585-2026) |
 | 2026-12-14 | Netherlands – IT services: consulting, software development, Internet and support – Afvalregistratieapplicatie | Gemeente Zoetermeer | 2027-01-13 |  | [link](https://ted.europa.eu/en/notice/-/detail/864913-2026) |
 | 2026-12-14 | Netherlands – Software-related services – Gemeente Montfoort - Financieel Systeem | Gemeente Montfoort | 2027-02-18 |  | [link](https://ted.europa.eu/en/notice/-/detail/866059-2026) |
 | 2026-12-16 | Netherlands – IT services: consulting, software development, Internet and support – Onderzoeks- en reviewdiensten voor d | N.V. Nederlandse Gasunie | 2027-02-12 | 1600000.0 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/870629-2026) |

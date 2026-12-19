@@ -4,7 +4,7 @@ description: "Open NSF grant opportunities on Grants.gov sorted by closing date,
 ---
 # Open NSF grant opportunities: nearest deadlines first
 
-112 NSF opportunities are posted and open on Grants.gov; the 25 closing soonest are shown. Refreshed 2026-12-18.
+111 NSF opportunities are posted and open on Grants.gov; the 25 closing soonest are shown. Refreshed 2026-12-19.
 
 | Closes | Number | Title | Agency | Opened | Notice |
 |---|---|---|---|---|---|

@@ -4,16 +4,10 @@ description: "New IT services (CPV 72) tenders published in France in the last 7
 ---
 # IT services tenders in France: new this week
 
-63 open competitions in CPV division 72 (IT services) were published by buyers in France since 2026-12-11; the newest 25 are shown. Refreshed 2026-12-18.
+57 open competitions in CPV division 72 (IT services) were published by buyers in France since 2026-12-12; the newest 25 are shown. Refreshed 2026-12-19.
 
 | Published | Title | Buyer | Deadline | Value | Notice |
 |---|---|---|---|---|---|
-| 2026-12-11 | France – Data-transmission equipment – Fourniture et renouvellement des automates de télégestion, mise en compatibilité  | Saint-Nazaire Agglomération - la CARENE | 2027-01-29 | 735000 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/861803-2026) |
-| 2026-12-11 | France – Maintenance services of radio-communications equipment – MAINTENANCE ET ASSISTANCE A L'EXPLOITATION DU RESEAU R | Bordeaux Métropole | 2027-01-29 | 27360000 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/862124-2026) |
-| 2026-12-11 | France – Scanning services – NUMERISATION DE DOSSIERS - ACCORD CADRE MONO-ATTRIBUTAIRE A BONS DE COMMANDE | OPH 13 HABITAT | 2026-12-17 |  | [link](https://ted.europa.eu/en/notice/-/detail/863002-2026) |
-| 2026-12-11 | France – Software supply services – Maintenance des solutions Fortinet et Stormshield et prestations associées | Conseil Départemental de la Mayenne | 2027-01-12 |  | [link](https://ted.europa.eu/en/notice/-/detail/863871-2026) |
-| 2026-12-11 | France – Software package and information systems – Solution WMS MONDELANGE | SNCF Réseau SA |  |  | [link](https://ted.europa.eu/en/notice/-/detail/864143-2026) |
-| 2026-12-11 | France – Computer back-up services – ACCORD-CADRE POUR LA REALISATION ET LA MAINTENANCE D'UN DISPOSITIF DE MISE A DISPOS | Association Pleiades | 2027-01-29 | 5000000 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/864154-2026) |
 | 2026-12-14 | France – Computer audit services – Prestations d’audit pour la certification « hébergement de données de santé » du CHU  | CHU AMIENS PICARDIE | 2027-01-18 |  | [link](https://ted.europa.eu/en/notice/-/detail/864631-2026) |
 | 2026-12-14 | France – Software programming and consultancy services – Prestations d'ingénierie informatique pour la qualification des | RECT- 35 | 2027-01-20 | 3500000 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/865229-2026) |
 | 2026-12-14 | France – Computer network services – Accord-cadre de prestations de modération des réseaux sociaux de l'EPMO-VGE | Ets public Musées Orsay et Orangerie | 2027-01-11 |  | [link](https://ted.europa.eu/en/notice/-/detail/865473-2026) |
@@ -33,6 +27,12 @@ description: "New IT services (CPV 72) tenders published in France in the last 7
 | 2026-12-15 | France – Computer-related services – Supervision et aide à l'automatisation | CDC Informatique |  | 8000000 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/869366-2026) |
 | 2026-12-15 | France – Textbooks – Acquisition de Ressources numériques, de Manuels scolaires numériques et papier, et d'un Métaplayer | Région Ile de France | 2026-12-18 | 26000000 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/870125-2026) |
 | 2026-12-15 | France – Data network management services – Marché infogérance réseau, sécurité et surveillance cybersécurité (SOC) | OPCO Santé | 2026-12-18 |  | [link](https://ted.europa.eu/en/notice/-/detail/870270-2026) |
+| 2026-12-15 | France – Software supply services – Renouvellement contrat de distribution logicielle DSI-NATIONAL-DAA | GRDF |  |  | [link](https://ted.europa.eu/en/notice/-/detail/870380-2026) |
+| 2026-12-15 | France – License management software development services – Acquisition de licences de la solution Google Workspace et p | Tribunal de Paris | 2027-01-11 |  | [link](https://ted.europa.eu/en/notice/-/detail/870555-2026) |
+| 2026-12-16 | France – Software package and information systems – E2MT² | Société nationale SNCF |  |  | [link](https://ted.europa.eu/en/notice/-/detail/871391-2026) |
+| 2026-12-16 | France – Advertising and marketing services – Marché de communication pour le recrutement de l’armée de l’Air et de l’Es | SGA / SDPAMG |  | 950000 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/871895-2026) |
+| 2026-12-16 | France – Software implementation services – ERP Finances-Achats | COMITE D'ORGANISATION DES JEUX OLYMPIQUES ET PARALYMPIQUES D'HIVER DES ALPES FRANCAISES 2030 |  | 0.00 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/872025-2026) |
+| 2026-12-16 | France – IT services: consulting, software development, Internet and support – Marché de prestations de conseil stratégi | AFPA | 2027-02-01 |  | [link](https://ted.europa.eu/en/notice/-/detail/873491-2026) |
 
 [Download CSV](it-services-france.csv) · [All weekly slices](../index.md)
 

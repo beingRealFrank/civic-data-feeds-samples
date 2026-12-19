@@ -4,27 +4,10 @@ description: "New IT services (CPV 72) tenders published in Germany in the last 
 ---
 # IT services tenders in Germany: new this week
 
-108 open competitions in CPV division 72 (IT services) were published by buyers in Germany since 2026-12-11; the newest 25 are shown. Refreshed 2026-12-18.
+91 open competitions in CPV division 72 (IT services) were published by buyers in Germany since 2026-12-12; the newest 25 are shown. Refreshed 2026-12-19.
 
 | Published | Title | Buyer | Deadline | Value | Notice |
 |---|---|---|---|---|---|
-| 2026-12-11 | Germany – Software programming and consultancy services – Rahmenvereinbarung für digitale Forensik und Incident-Response | Kassenärztliche Bundesvereinigung K.d.ö.R. | 2027-01-21 |  | [link](https://ted.europa.eu/en/notice/-/detail/860921-2026) |
-| 2026-12-11 | Germany – Software supply services – Simulation von Cyber-Angriffen - Zunächst als Phishing mit Meldebutton in MS Outloo | KfW Bankengruppe | 2027-01-25 |  | [link](https://ted.europa.eu/en/notice/-/detail/860947-2026) |
-| 2026-12-11 | Germany – Medical software package – PACS - Lieferung, Installation und Inbetriebnahme eines PACS inkl. Datenmigration,  | Gesundheitszentrum Odenwaldkreis GmbH | 2027-01-11 |  | [link](https://ted.europa.eu/en/notice/-/detail/861127-2026) |
-| 2026-12-11 | Germany – IT services: consulting, software development, Internet and support – Rahmenverträge über Beratungsleistungen  | Sächsische Staatskanzlei |  | 1128667.00 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/861466-2026) |
-| 2026-12-11 | Germany – Custom software development services – Konzeption, Entwicklung, Implementierung, Integration und betriebsferti | Pro Arbeit – Kreis Offenbach – (AöR) Kommunales Jobcenter |  |  | [link](https://ted.europa.eu/en/notice/-/detail/862308-2026) |
-| 2026-12-11 | Germany – IT services: consulting, software development, Internet and support – Rahmenverträge über Beratungsleistungen  | Sächsische Staatskanzlei |  | 2547610.00 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/862509-2026) |
-| 2026-12-11 | Germany – Programming services of application software – "LIMES unLIMited" - Entwicklung und Betrieb einer nativen Augme | Tourismus NRW e.V. |  |  | [link](https://ted.europa.eu/en/notice/-/detail/862633-2026) |
-| 2026-12-11 | Germany – Software-related services – Taxiersoftware & Abrechnungsdienstleistung | Universitätsmedizin der Johannes Gutenberg-Universität Mainz | 2027-01-12 |  | [link](https://ted.europa.eu/en/notice/-/detail/862898-2026) |
-| 2026-12-11 | Germany – Personal computers – RV Endgeräte 2026 | Universitätsklinikum Schleswig-Holstein AöR | 2027-01-29 |  | [link](https://ted.europa.eu/en/notice/-/detail/863178-2026) |
-| 2026-12-11 | Germany – Energy and related services – Mexico-D 2 | TenneT Offshore GmbH |  | 1 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/863226-2026) |
-| 2026-12-11 | Germany – Computer back-up and catalogue conversion services – Erneuerung und Migration der Server-, Storage- und Backup | Stiftung Naturschutz Schleswig-Holstein |  |  | [link](https://ted.europa.eu/en/notice/-/detail/863530-2026) |
-| 2026-12-11 | Germany – Software consultancy services – Weiterentwicklung Adobe Experience Manager (AEM) | Investitionsbank Berlin | 2027-01-14 |  | [link](https://ted.europa.eu/en/notice/-/detail/863543-2026) |
-| 2026-12-11 | Germany – IT services: consulting, software development, Internet and support – App-Entwicklung klasseSachsen (AT) für d | Staatliche Schlösser, Burgen und Gärten Sachsen gGmbH | 2026-12-22 |  | [link](https://ted.europa.eu/en/notice/-/detail/863709-2026) |
-| 2026-12-11 | Germany – Internet services – Planung, Errichtung und Betrieb eines geförderten Gigabitnetzes in der Stadt Vohburg an de | Stadt Vohburg a.d. Donau |  |  | [link](https://ted.europa.eu/en/notice/-/detail/863813-2026) |
-| 2026-12-11 | Germany – IT services: consulting, software development, Internet and support – Auslagerung SAP Betriebsleistungen nebst | Wirtschaftsbetrieb Ludwigshafen (WBL) |  |  | [link](https://ted.europa.eu/en/notice/-/detail/864168-2026) |
-| 2026-12-11 | Germany – IT services: consulting, software development, Internet and support – Rahmenverträge über Beratungsleistungen  | Sächsische Staatskanzlei |  | 3378116.50 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/864270-2026) |
-| 2026-12-11 | Germany – IT services: consulting, software development, Internet and support – Rahmenverträge über Beratungsleistungen  | Sächsische Staatskanzlei |  | 10713897.00 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/864440-2026) |
 | 2026-12-14 | Germany – Software maintenance and repair services – Verlängerung Softwarepflege i2 Analyst´s Notebook Lizenzen | Generalzolldirektion Zentrale Beschaffungsstelle der Bundesfinanzverwaltung | 2027-01-11 |  | [link](https://ted.europa.eu/en/notice/-/detail/864575-2026) |
 | 2026-12-14 | Germany – Sales, marketing and business intelligence software package – ERP Lösung- Los BI | Medizinischer Dienst Baden-Württemberg |  | 1000.00 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/864626-2026) |
 | 2026-12-14 | Germany – Computer network services – Wide Area Network auf Basis von MPLS- und Internetdatenleitungen in Verbindung mit | Kaufmännische Krankenkasse - KKH | 2026-12-28 |  | [link](https://ted.europa.eu/en/notice/-/detail/864637-2026) |
@@ -33,6 +16,23 @@ description: "New IT services (CPV 72) tenders published in Germany in the last 
 | 2026-12-14 | Germany – Network management software services – Dienstleistung für den IT Support der Celler Grundschulen | Zweckverband Kommunale Datenverarbeitung Oldenburg (KDO) | 2027-01-14 |  | [link](https://ted.europa.eu/en/notice/-/detail/864735-2026) |
 | 2026-12-14 | Germany – IT services: consulting, software development, Internet and support – Rahmenvereinbarung über Entwicklungsleis | FWU Institut für Film und Bild in Wissenschaft und Unterricht gGmbH | 2026-12-28 | 1200000.00 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/864915-2026) |
 | 2026-12-14 | Germany – IT services: consulting, software development, Internet and support – Rahmenvertrag über Leistungen im Matrix4 | Conitas GmbH |  |  | [link](https://ted.europa.eu/en/notice/-/detail/864957-2026) |
+| 2026-12-14 | Germany – IT services: consulting, software development, Internet and support – Managed Service E-AKTE 2027 | Bundesagentur für Arbeit (BA), vertreten durch den Vorstand, hier vertreten durch die Leitung des Geschäftsbereiches Ein | 2027-01-28 |  | [link](https://ted.europa.eu/en/notice/-/detail/864989-2026) |
+| 2026-12-14 | Germany – Software-related services – Microsoft Unified Support | Deutsche Rentenversicherung Knappschaft-Bahn-See | 2027-01-05 |  | [link](https://ted.europa.eu/en/notice/-/detail/865154-2026) |
+| 2026-12-14 | Germany – Software programming and consultancy services – Rahmenvertrag über die Weiterentwicklung der KI-Plattform | Stadtwerke Leipzig GmbH |  |  | [link](https://ted.europa.eu/en/notice/-/detail/865243-2026) |
+| 2026-12-14 | Germany – Document management services – Beschaffung eines Dokumentenmanagement (DMS) inkl. Einführung, Migration, Berei | Landkreis Rostock | 2027-01-27 | 382352.94 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/865519-2026) |
+| 2026-12-14 | Germany – Software implementation services – Beschaffung von Oracle Primavera Cloud inkl. Implementierungsleistungen | HafenCity Hamburg GmbH | 2027-01-15 |  | [link](https://ted.europa.eu/en/notice/-/detail/865596-2026) |
+| 2026-12-14 | Germany – Systems and technical consultancy services – Rahmenverträge für Unterstützungsdienstleistungen Projektmanageme | Berliner Verkehrsbetriebe, Bereich Einkauf/ Materialwirtschaft |  |  | [link](https://ted.europa.eu/en/notice/-/detail/865622-2026) |
+| 2026-12-14 | Germany – Internet service providers ISP – Gemeinde Schweitenkirchen-Gigabit-RL 2.0 (2023) - Auswahlverfahren einer Dien | Gemeinde Schweitenkirchen |  |  | [link](https://ted.europa.eu/en/notice/-/detail/865632-2026) |
+| 2026-12-14 | Germany – IT services: consulting, software development, Internet and support – Betreuung, Pflege Engergiert in NRW | Staatskanzlei des Landes Nordrhein-Westfalen | 2027-01-14 |  | [link](https://ted.europa.eu/en/notice/-/detail/865678-2026) |
+| 2026-12-14 | Germany – Software programming and consultancy services – Verwaltungssoftware für Kita und Kindertagespflege | Stadt Augsburg |  |  | [link](https://ted.europa.eu/en/notice/-/detail/865689-2026) |
+| 2026-12-14 | Germany – Systems support services – ePA-Aktensystem | BARMER |  |  | [link](https://ted.europa.eu/en/notice/-/detail/866184-2026) |
+| 2026-12-14 | Germany – Financial leasing services – Leasing Firewall 27 | Landkreis Augsburg - Vergabestelle | 2027-01-18 | 926000.00 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/866377-2026) |
+| 2026-12-14 | Germany – Data-processing machines (hardware) – Beschaffung von IT-Leistungen für die Netzwerk Universitätsmedizin NUM G | Netzwerk Universitätsmedizin NUM GmbH | 2026-12-17 |  | [link](https://ted.europa.eu/en/notice/-/detail/866732-2026) |
+| 2026-12-14 | Germany – Electrical wiring and fitting work – EU-weite Ausschreibung der Gebäudeautomation für die Technische Gebäudeau | Zweckverband Abfallbehandlung Kahlenberg | 2027-01-27 |  | [link](https://ted.europa.eu/en/notice/-/detail/866855-2026) |
+| 2026-12-14 | Germany – IT software package – SOC - Security Operations Center | Hamburger Energienetze GmbH |  |  | [link](https://ted.europa.eu/en/notice/-/detail/867466-2026) |
+| 2026-12-14 | Denmark, Sweden, Germany – Project management consultancy services – Contract about Project management consultancy servi | Guldborgsund Municipality | 2027-01-13 | 290000 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/867629-2026) |
+| 2026-12-14 | Germany – Industry specific software package – Einführung einer Software zur Durchführung von Vollstreckungsmaßnahmen (K | Stadt Bielefeld - Amt für Zentrale Leistungen | 2027-01-18 |  | [link](https://ted.europa.eu/en/notice/-/detail/867827-2026) |
+| 2026-12-14 | Germany – IT services: consulting, software development, Internet and support – Entwicklung und Umsetzung einer digitale | Antidiskriminierungsstelle des Bundes | 2026-12-22 |  | [link](https://ted.europa.eu/en/notice/-/detail/867904-2026) |
 
 [Download CSV](it-services-germany.csv) · [All weekly slices](../index.md)
 
