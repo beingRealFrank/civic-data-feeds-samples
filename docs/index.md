@@ -26,6 +26,7 @@ Weekly samples from four Apify Actors by Frank Gilroy. Last refreshed 2026-12-18
 - [EIA-860M canceled, postponed and retired generators](guides/eia-860m-canceled-retired-generators.md)
 - [TED publication numbers and notice links](guides/ted-notice-links-and-publication-numbers.md)
 - [TED notice pages return HTTP 202 with an empty body](guides/ted-notice-page-http-202-waf-challenge.md)
+- [TED Search API paging returns fewer notices than totalNoticeCount](guides/ted-api-pagination-missing-notices.md)
 
 ## Automate it
 - [n8n workflows: new tenders, grants and power projects to Slack](https://github.com/beingRealFrank/civic-data-feeds-workflows)
