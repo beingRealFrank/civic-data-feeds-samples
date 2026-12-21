@@ -4,7 +4,7 @@ description: "Open federal and public-sector tenders from Quebec buyers on Canad
 ---
 # Open Canadian government tenders from buyers in Quebec
 
-447 notices from buyers located in Quebec are open on CanadaBuys; the 25 newest are shown. Refreshed 2026-12-19.
+447 notices from buyers located in Quebec are open on CanadaBuys; the 25 newest are shown. Refreshed 2026-12-21.
 
 | Published | Title | Buyer | Closes | Notice |
 |---|---|---|---|---|

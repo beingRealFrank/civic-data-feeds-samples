@@ -4,7 +4,7 @@ description: "New IT services (CPV 72) tenders published in Belgium in the last 
 ---
 # IT services tenders in Belgium: new this week
 
-23 open competitions in CPV division 72 (IT services) were published by buyers in Belgium since 2026-12-12; the newest 23 are shown. Refreshed 2026-12-19.
+31 open competitions in CPV division 72 (IT services) were published by buyers in Belgium since 2026-12-14; the newest 25 are shown. Refreshed 2026-12-21.
 
 | Published | Title | Buyer | Deadline | Value | Notice |
 |---|---|---|---|---|---|
@@ -31,6 +31,8 @@ description: "New IT services (CPV 72) tenders published in Belgium in the last 
 | 2026-12-18 | Belgium – IT services: consulting, software development, Internet and support – Bestek met betrekking tot de vernieuwing | caisse auxiliaire de paiement des allocations de chômage | 2027-01-26 |  | [link](https://ted.europa.eu/en/notice/-/detail/882205-2026) |
 | 2026-12-18 | Belgium – IT services: consulting, software development, Internet and support – Migration de l'infrastructure mail actue | Ville d'AUBANGE | 2027-01-29 |  | [link](https://ted.europa.eu/en/notice/-/detail/883267-2026) |
 | 2026-12-18 | Belgium – IT services: consulting, software development, Internet and support – Geïntegreerd bezoekersplatform voor tick | vzw Het Domein Bokrijk |  |  | [link](https://ted.europa.eu/en/notice/-/detail/884098-2026) |
+| 2026-12-21 | Belgium – Software-related services – Raamovereenkomst voor proactief onderhoud, support/incidentbeheer (SLA), en verder | VZW Arteveldehogeschool |  |  | [link](https://ted.europa.eu/en/notice/-/detail/885254-2026) |
+| 2026-12-21 | Belgium – Research and development services and related consultancy services – Clean Hydrogen JU Knowledge Hub | Clean Hydrogen Joint Undertaking | 2027-02-17 | 1400000 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/887953-2026) |
 
 [Download CSV](it-services-belgium.csv) · [All weekly slices](../index.md)
 

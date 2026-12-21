@@ -4,7 +4,7 @@ description: "Open federal and public-sector tenders from Alberta buyers on Cana
 ---
 # Open Canadian government tenders from buyers in Alberta
 
-26 notices from buyers located in Alberta are open on CanadaBuys; the 25 newest are shown. Refreshed 2026-12-19.
+26 notices from buyers located in Alberta are open on CanadaBuys; the 25 newest are shown. Refreshed 2026-12-21.
 
 | Published | Title | Buyer | Closes | Notice |
 |---|---|---|---|---|

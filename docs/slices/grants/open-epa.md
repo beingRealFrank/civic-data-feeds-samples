@@ -4,7 +4,7 @@ description: "Open EPA grant opportunities on Grants.gov sorted by closing date,
 ---
 # Open EPA grant opportunities: nearest deadlines first
 
-13 EPA opportunities are posted and open on Grants.gov; the 13 closing soonest are shown. Refreshed 2026-12-19.
+13 EPA opportunities are posted and open on Grants.gov; the 13 closing soonest are shown. Refreshed 2026-12-21.
 
 | Closes | Number | Title | Agency | Opened | Notice |
 |---|---|---|---|---|---|

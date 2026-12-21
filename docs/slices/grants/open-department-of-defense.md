@@ -4,7 +4,7 @@ description: "Open Department of Defense grant opportunities on Grants.gov sorte
 ---
 # Open Department of Defense grant opportunities: nearest deadlines first
 
-51 Department of Defense opportunities are posted and open on Grants.gov; the 25 closing soonest are shown. Refreshed 2026-12-19.
+51 Department of Defense opportunities are posted and open on Grants.gov; the 25 closing soonest are shown. Refreshed 2026-12-21.
 
 | Closes | Number | Title | Agency | Opened | Notice |
 |---|---|---|---|---|---|

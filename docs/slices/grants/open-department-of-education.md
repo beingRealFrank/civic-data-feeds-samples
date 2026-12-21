@@ -4,7 +4,7 @@ description: "Open Department of Education grant opportunities on Grants.gov sor
 ---
 # Open Department of Education grant opportunities: nearest deadlines first
 
-2 Department of Education opportunities are posted and open on Grants.gov; the 2 closing soonest are shown. Refreshed 2026-12-19.
+2 Department of Education opportunities are posted and open on Grants.gov; the 2 closing soonest are shown. Refreshed 2026-12-21.
 
 | Closes | Number | Title | Agency | Opened | Notice |
 |---|---|---|---|---|---|

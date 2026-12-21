@@ -4,7 +4,7 @@ description: "New IT services (CPV 72) tenders published in France in the last 7
 ---
 # IT services tenders in France: new this week
 
-57 open competitions in CPV division 72 (IT services) were published by buyers in France since 2026-12-12; the newest 25 are shown. Refreshed 2026-12-19.
+68 open competitions in CPV division 72 (IT services) were published by buyers in France since 2026-12-14; the newest 25 are shown. Refreshed 2026-12-21.
 
 | Published | Title | Buyer | Deadline | Value | Notice |
 |---|---|---|---|---|---|

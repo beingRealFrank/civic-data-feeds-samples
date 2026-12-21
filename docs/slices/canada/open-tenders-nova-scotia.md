@@ -4,7 +4,7 @@ description: "Open federal and public-sector tenders from Nova Scotia buyers on 
 ---
 # Open Canadian government tenders from buyers in Nova Scotia
 
-17 notices from buyers located in Nova Scotia are open on CanadaBuys; the 17 newest are shown. Refreshed 2026-12-19.
+17 notices from buyers located in Nova Scotia are open on CanadaBuys; the 17 newest are shown. Refreshed 2026-12-21.
 
 | Published | Title | Buyer | Closes | Notice |
 |---|---|---|---|---|

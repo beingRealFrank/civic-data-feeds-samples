@@ -4,7 +4,7 @@ description: "New IT services (CPV 72) tenders published in Germany in the last 
 ---
 # IT services tenders in Germany: new this week
 
-91 open competitions in CPV division 72 (IT services) were published by buyers in Germany since 2026-12-12; the newest 25 are shown. Refreshed 2026-12-19.
+115 open competitions in CPV division 72 (IT services) were published by buyers in Germany since 2026-12-14; the newest 25 are shown. Refreshed 2026-12-21.
 
 | Published | Title | Buyer | Deadline | Value | Notice |
 |---|---|---|---|---|---|

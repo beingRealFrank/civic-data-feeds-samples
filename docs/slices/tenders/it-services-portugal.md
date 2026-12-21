@@ -4,7 +4,7 @@ description: "New IT services (CPV 72) tenders published in Portugal in the last
 ---
 # IT services tenders in Portugal: new this week
 
-14 open competitions in CPV division 72 (IT services) were published by buyers in Portugal since 2026-12-12; the newest 14 are shown. Refreshed 2026-12-19.
+21 open competitions in CPV division 72 (IT services) were published by buyers in Portugal since 2026-12-14; the newest 21 are shown. Refreshed 2026-12-21.
 
 | Published | Title | Buyer | Deadline | Value | Notice |
 |---|---|---|---|---|---|
@@ -22,6 +22,13 @@ description: "New IT services (CPV 72) tenders published in Portugal in the last
 | 2026-12-18 | Portugal – Software-related services – AQUISIÇÃO DO LICENCIAMENTO MICROSOFT OFFICE 365 | Universidade de Trás-os-Montes e Alto Douro | 2027-01-15 |  | [link](https://ted.europa.eu/en/notice/-/detail/882385-2026) |
 | 2026-12-18 | Portugal – Software programming and consultancy services – 48/CLPQ/AT/2026_Aquisição de serviços de desenvolvimento apli | Autoridade Tributária e Aduaneira |  |  | [link](https://ted.europa.eu/en/notice/-/detail/883439-2026) |
 | 2026-12-18 | Portugal – Information technology services – Aquisição de Serviços de Cloud, Comunicações Dedicadas e Data Hub para o Mu | Município de Lisboa | 2027-01-28 | 7500000 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/884615-2026) |
+| 2026-12-21 | Portugal – Computer-related services – (DAG) Aquisição de Serviços de Desenvolvimento Tecnológico para Manutenção Evolut | Serviços Partilhados do Ministério da Saúde, EPE | 2027-01-15 | 418320 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/885585-2026) |
+| 2026-12-21 | Portugal – Software programming and consultancy services – 23/CLPQ/AT/2026 - Aquisição de serviços de desenvolvimento ap | Autoridade Tributária e Aduaneira |  |  | [link](https://ted.europa.eu/en/notice/-/detail/885786-2026) |
+| 2026-12-21 | Portugal – Software programming and consultancy services – 47/CLPQ/AT/2026 - Aquisição de serviços de desenvolvimento ap | Autoridade Tributária e Aduaneira |  |  | [link](https://ted.europa.eu/en/notice/-/detail/886834-2026) |
+| 2026-12-21 | Portugal – Software programming and consultancy services – 33/CLPQ-AT/2026 Aquisição de serviços para o projeto de Manut | Autoridade Tributária e Aduaneira |  |  | [link](https://ted.europa.eu/en/notice/-/detail/886980-2026) |
+| 2026-12-21 | Portugal – Technical computer support services – 57/CP/AT/2026 - Aquisição de serviços de assistência técnica à Applianc | Autoridade Tributária e Aduaneira | 2027-01-16 |  | [link](https://ted.europa.eu/en/notice/-/detail/887471-2026) |
+| 2026-12-21 | Portugal – Software supply services – Aquisição de serviços para plataforma de Gestão de Ativos, Stocks e Operações (GAS | Município de Lisboa | 2027-02-02 | 2300000 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/888557-2026) |
+| 2026-12-21 | Portugal – Software supply services – AQUISIÇAO DE LICENÇAS DE SOFTWARE PARA O IMT,IP-RAM, POR LOTES: LOTE 1 -LICENÇAS S | Instituto de Mobilidade e Transportes, IP-RAM | 2027-01-18 | 281004.4 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/888859-2026) |
 
 [Download CSV](it-services-portugal.csv) · [All weekly slices](../index.md)
 

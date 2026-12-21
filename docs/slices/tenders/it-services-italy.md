@@ -4,7 +4,7 @@ description: "New IT services (CPV 72) tenders published in Italy in the last 7 
 ---
 # IT services tenders in Italy: new this week
 
-19 open competitions in CPV division 72 (IT services) were published by buyers in Italy since 2026-12-12; the newest 19 are shown. Refreshed 2026-12-19.
+26 open competitions in CPV division 72 (IT services) were published by buyers in Italy since 2026-12-14; the newest 25 are shown. Refreshed 2026-12-21.
 
 | Published | Title | Buyer | Deadline | Value | Notice |
 |---|---|---|---|---|---|
@@ -27,6 +27,12 @@ description: "New IT services (CPV 72) tenders published in Italy in the last 7 
 | 2026-12-18 | Italy – Repair, maintenance and associated services related to personal computers, office equipment, telecommunications  | CONSIP SPA | 2027-02-09 | 487008000.00 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/883863-2026) |
 | 2026-12-18 | Italy – System and support services – Acquisto mediante procedura aperta telematica sopra soglia comunitaria, ex art. 71 | AREA - AREA BILANCIO, RISORSE FINANZIARIE, ICT, AFFARI GENERALI E SEMPLIFICAZIONE - DIREZIONE - ICT, AGENDA DIGITALE E S | 2027-01-21 | 322060.00 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/884181-2026) |
 | 2026-12-18 | Italy – Programming services of application software – PROCEDURA TELEMATICA APERTA SOPRA SOGLIA COMUNITARIA PER L’AFFIDA | CENTRALE UNICA DI COMMITTENZA DEI COMUNI DI SALSOMAGGIORE TERME E FIDENZA | 2027-01-22 | 1020199.60 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/884226-2026) |
+| 2026-12-21 | Italy – Car park management services – Gara europea a procedura aperta per l'affidamento della gestione del servizio di  | Comune di Gaeta - Polizia Locale | 2027-02-15 | 3482846.10 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/885145-2026) |
+| 2026-12-21 | Italy – Computer support and consultancy services – SERVIZI TECNICI A SUPPORTO DELL’AREA SERVIZI ICT DEL POLITECNICO DI  | Politecnico di Milano | 2027-02-09 | 2429856.00 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/886179-2026) |
+| 2026-12-21 | Italy – Data services – GARA EUROPEA A PROCEDURA APERTA PER AFFIDAMENTO DEL SERVIZIO DI GESTIONE DEL PROCEDIMENTO SANZIO | SPERLONGA | 2026-12-28 | 3945700.00 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/886708-2026) |
+| 2026-12-21 | Italy – Software programming and consultancy services – Procedura di dialogo competitivo sopra soglia comunitaria ex art | Innovhub - Stazioni Sperimentali per l'Industria S.r.l. |  | 1127901.26 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/887551-2026) |
+| 2026-12-21 | Italy – IT software development services – 2600970 - Servizi per lo sviluppo e la gestione del sistema di telecontrollo  | CAP HOLDING S.P.A. | 2027-01-18 | 2930356.80 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/887572-2026) |
+| 2026-12-21 | Italy – Helpdesk and support services – Nuovo software tributi | AEMME Linea Ambiente S.r.l. | 2027-01-29 | 1298681.82 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/888035-2026) |
 
 [Download CSV](it-services-italy.csv) · [All weekly slices](../index.md)
 

@@ -1,6 +1,6 @@
 # Planned US solar and battery projects, 50 MW and up
 
-Projects in the EIA-860M planned inventory in Texas with expected online months. Refreshed 2026-12-18; 12 rows shown.
+Projects in the EIA-860M planned inventory in Texas with expected online months. Refreshed 2026-12-21; 12 rows shown.
 
 [Run this yourself or get the full, filtered feed: us-power-plant-pipeline on Apify](https://apify.com/civic_data_feeds/us-power-plant-pipeline)
 

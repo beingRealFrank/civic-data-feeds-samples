@@ -4,7 +4,7 @@ description: "New IT services (CPV 72) tenders published in Ireland in the last 
 ---
 # IT services tenders in Ireland: new this week
 
-14 open competitions in CPV division 72 (IT services) were published by buyers in Ireland since 2026-12-12; the newest 14 are shown. Refreshed 2026-12-19.
+18 open competitions in CPV division 72 (IT services) were published by buyers in Ireland since 2026-12-14; the newest 18 are shown. Refreshed 2026-12-21.
 
 | Published | Title | Buyer | Deadline | Value | Notice |
 |---|---|---|---|---|---|
@@ -22,6 +22,10 @@ description: "New IT services (CPV 72) tenders published in Ireland in the last 
 | 2026-12-17 | Ireland – Data management services – Invitation to Tender for Outsourced Data Protection Officer Services | Bord Bia (Irish Food Board) | 2027-01-25 | 210000 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/878262-2026) |
 | 2026-12-17 | Ireland – IT services: consulting, software development, Internet and support – Request for Tender for Single Party Fram | Dublin City Council | 2027-01-26 | 700000 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/879105-2026) |
 | 2026-12-18 | Ireland – Software package and information systems – 10184 Provision of CIÉ Legal Department Case Management System | Coras Iompair Eireann (CIE Utility) |  | 500000 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/881414-2026) |
+| 2026-12-21 | Ireland – Software supply services – Cloud-Based Time and Attendance Management System | Legal Aid Board | 2027-01-26 | 360000 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/885796-2026) |
+| 2026-12-21 | Ireland – Software implementation services – Provision Of Mobile Transit Application for Journey Planning and Real Time  | National Transport Authority_1149 | 2027-02-03 | 3700000 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/885854-2026) |
+| 2026-12-21 | Ireland – Software implementation services – GB 11/26 Project Portfolio Management (PPM) System | Bord na Móna PLC |  | 25000000 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/886624-2026) |
+| 2026-12-21 | Ireland – IT services: consulting, software development, Internet and support – AC-2026-42 Provision of Hosting, support | The Arts Council | 2027-01-28 | 70000 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/887214-2026) |
 
 [Download CSV](it-services-ireland.csv) · [All weekly slices](../index.md)
 

@@ -4,7 +4,7 @@ description: "New IT services (CPV 72) tenders published in Austria in the last 
 ---
 # IT services tenders in Austria: new this week
 
-11 open competitions in CPV division 72 (IT services) were published by buyers in Austria since 2026-12-12; the newest 11 are shown. Refreshed 2026-12-19.
+14 open competitions in CPV division 72 (IT services) were published by buyers in Austria since 2026-12-14; the newest 14 are shown. Refreshed 2026-12-21.
 
 | Published | Title | Buyer | Deadline | Value | Notice |
 |---|---|---|---|---|---|
@@ -19,6 +19,9 @@ description: "New IT services (CPV 72) tenders published in Austria in the last 
 | 2026-12-17 | Austria – Software development services – Fragen- und Prüfungsmanagementplattform | Medizinische Universität Wien |  |  | [link](https://ted.europa.eu/en/notice/-/detail/879629-2026) |
 | 2026-12-18 | Austria – Software development services – Vergabeverfahren „Relaunch AIT-Website“ | AIT Austrian Institute of Technology GmbH |  |  | [link](https://ted.europa.eu/en/notice/-/detail/882008-2026) |
 | 2026-12-18 | Austria – IT services: consulting, software development, Internet and support – FME-DL 2027 - Beschaffung Support, Techn | Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft | 2027-01-22 |  | [link](https://ted.europa.eu/en/notice/-/detail/883119-2026) |
+| 2026-12-21 | Austria – Internet services – PMCS: Public Multi Cloud Services - PMCS: Public Multi Cloud Services | ÖBB-Holding AG mit allen verbundenen Unternehmen |  |  | [link](https://ted.europa.eu/en/notice/-/detail/887748-2026) |
+| 2026-12-21 | Austria – Software-related services – LLM2026 - Lifecycleleistungen Leittechnik Mautstellen | Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft | 2027-01-29 |  | [link](https://ted.europa.eu/en/notice/-/detail/887904-2026) |
+| 2026-12-21 | Austria – Software-related services – WN-3210084548 Rahmenvertrag ARIS Services | WIENER NETZE GmbH |  |  | [link](https://ted.europa.eu/en/notice/-/detail/888845-2026) |
 
 [Download CSV](it-services-austria.csv) · [All weekly slices](../index.md)
 

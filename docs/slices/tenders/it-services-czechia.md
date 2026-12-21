@@ -4,7 +4,7 @@ description: "New IT services (CPV 72) tenders published in Czechia in the last 
 ---
 # IT services tenders in Czechia: new this week
 
-45 open competitions in CPV division 72 (IT services) were published by buyers in Czechia since 2026-12-12; the newest 25 are shown. Refreshed 2026-12-19.
+54 open competitions in CPV division 72 (IT services) were published by buyers in Czechia since 2026-12-14; the newest 25 are shown. Refreshed 2026-12-21.
 
 | Published | Title | Buyer | Deadline | Value | Notice |
 |---|---|---|---|---|---|

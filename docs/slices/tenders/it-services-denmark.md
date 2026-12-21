@@ -4,7 +4,7 @@ description: "New IT services (CPV 72) tenders published in Denmark in the last 
 ---
 # IT services tenders in Denmark: new this week
 
-9 open competitions in CPV division 72 (IT services) were published by buyers in Denmark since 2026-12-12; the newest 9 are shown. Refreshed 2026-12-19.
+10 open competitions in CPV division 72 (IT services) were published by buyers in Denmark since 2026-12-14; the newest 10 are shown. Refreshed 2026-12-21.
 
 | Published | Title | Buyer | Deadline | Value | Notice |
 |---|---|---|---|---|---|
@@ -17,6 +17,7 @@ description: "New IT services (CPV 72) tenders published in Denmark in the last 
 | 2026-12-17 | Denmark – IT services: consulting, software development, Internet and support – Ernærings- og forplejningssystem (EFS) | Region Syddanmark | 2027-01-29 |  | [link](https://ted.europa.eu/en/notice/-/detail/878868-2026) |
 | 2026-12-18 | Denmark – IT services: consulting, software development, Internet and support – Udbud af IT-system til sterilflow - Regi | Region Midtjylland |  | 40000000 ['DKK'] | [link](https://ted.europa.eu/en/notice/-/detail/881916-2026) |
 | 2026-12-18 | Denmark – Data supply services – Levering af GIS-data for sorte og hvide flader på statsvejnettet. | Vejdirektoratet | 2027-01-26 | 2550000 ['DKK'] | [link](https://ted.europa.eu/en/notice/-/detail/883435-2026) |
+| 2026-12-21 | Denmark, Belgium – IT services: consulting, software development, Internet and support – EEA/DTL/R0/26/002 - Provision o | European Environment Agency (EEA) | 2027-02-01 | 935000 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/889426-2026) |
 
 [Download CSV](it-services-denmark.csv) · [All weekly slices](../index.md)
 

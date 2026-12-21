@@ -4,7 +4,7 @@ description: "Open CDC grant opportunities on Grants.gov sorted by closing date,
 ---
 # Open CDC grant opportunities: nearest deadlines first
 
-22 CDC opportunities are posted and open on Grants.gov; the 22 closing soonest are shown. Refreshed 2026-12-19.
+22 CDC opportunities are posted and open on Grants.gov; the 22 closing soonest are shown. Refreshed 2026-12-21.
 
 | Closes | Number | Title | Agency | Opened | Notice |
 |---|---|---|---|---|---|

@@ -4,7 +4,7 @@ description: "New IT services (CPV 72) tenders published in Sweden in the last 7
 ---
 # IT services tenders in Sweden: new this week
 
-24 open competitions in CPV division 72 (IT services) were published by buyers in Sweden since 2026-12-12; the newest 24 are shown. Refreshed 2026-12-19.
+32 open competitions in CPV division 72 (IT services) were published by buyers in Sweden since 2026-12-14; the newest 25 are shown. Refreshed 2026-12-21.
 
 | Published | Title | Buyer | Deadline | Value | Notice |
 |---|---|---|---|---|---|
@@ -32,6 +32,7 @@ description: "New IT services (CPV 72) tenders published in Sweden in the last 7
 | 2026-12-18 | Sweden – Plumbing consultancy services – Automationskonsult Gästrike Vatten AB | Gästrike Vatten AB | 2027-01-25 | 48000002 ['SEK'] | [link](https://ted.europa.eu/en/notice/-/detail/883235-2026) |
 | 2026-12-18 | Sweden – Advisory architectural services – Dynamisk inköpsystem Konsulttjänster Luleå Energi Koncernen | Luleå Energi Aktiebolag |  |  | [link](https://ted.europa.eu/en/notice/-/detail/883520-2026) |
 | 2026-12-18 | Sweden – IT services: consulting, software development, Internet and support – Programvara textilproduktion och lager | Telge Inköp AB | 2027-02-04 |  | [link](https://ted.europa.eu/en/notice/-/detail/883540-2026) |
+| 2026-12-21 | Sweden – IT services: consulting, software development, Internet and support – Smart Energi - K2 | Sinfra |  |  | [link](https://ted.europa.eu/en/notice/-/detail/885517-2026) |
 
 [Download CSV](it-services-sweden.csv) · [All weekly slices](../index.md)
 

@@ -4,7 +4,7 @@ description: "New IT services (CPV 72) tenders published in Netherlands in the l
 ---
 # IT services tenders in Netherlands: new this week
 
-21 open competitions in CPV division 72 (IT services) were published by buyers in Netherlands since 2026-12-12; the newest 21 are shown. Refreshed 2026-12-19.
+29 open competitions in CPV division 72 (IT services) were published by buyers in Netherlands since 2026-12-14; the newest 25 are shown. Refreshed 2026-12-21.
 
 | Published | Title | Buyer | Deadline | Value | Notice |
 |---|---|---|---|---|---|
@@ -29,6 +29,10 @@ description: "New IT services (CPV 72) tenders published in Netherlands in the l
 | 2026-12-18 | Netherlands – Computer network services – Network Management Services (SPOC/ Regiepartner Netwerkdomein) | Stichting Gilde Opleidingen | 2027-01-25 |  | [link](https://ted.europa.eu/en/notice/-/detail/883727-2026) |
 | 2026-12-18 | Netherlands – Software package and information systems – Sociaal Domein-software | Gemeente Nijkerk | 2027-02-08 | 3335.0 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/883759-2026) |
 | 2026-12-18 | Netherlands – World wide web (www) site design services – Websites en Intranet | Veiligheids- en Gezondheidsregio Gelderland-Midden |  | 800000.0 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/884349-2026) |
+| 2026-12-21 | Netherlands – Software programming and consultancy services – New generation of the Benelux Patent Platform (BPP 3.0) | Benelux Organisatie voor de Intellectuele Eigendom (BOIP) |  | 10000000 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/885376-2026) |
+| 2026-12-21 | Netherlands – Software supply services – Klantgeleidingssysteem | Gemeente Alkmaar | 2027-02-16 |  | [link](https://ted.europa.eu/en/notice/-/detail/885845-2026) |
+| 2026-12-21 | Netherlands – Computer equipment and supplies – End User en Werkplek Devices | Gemeente Haarlem | 2027-01-19 | 11500000 ['EUR'] | [link](https://ted.europa.eu/en/notice/-/detail/886337-2026) |
+| 2026-12-21 | Netherlands – IT services: consulting, software development, Internet and support – PSA-systeem | Gemeenschappelijke Regeling Ferm Werk | 2027-01-29 |  | [link](https://ted.europa.eu/en/notice/-/detail/886734-2026) |
 
 [Download CSV](it-services-netherlands.csv) · [All weekly slices](../index.md)
 

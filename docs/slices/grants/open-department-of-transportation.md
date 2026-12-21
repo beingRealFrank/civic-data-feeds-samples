@@ -4,7 +4,7 @@ description: "Open Department of Transportation grant opportunities on Grants.go
 ---
 # Open Department of Transportation grant opportunities: nearest deadlines first
 
-11 Department of Transportation opportunities are posted and open on Grants.gov; the 11 closing soonest are shown. Refreshed 2026-12-19.
+11 Department of Transportation opportunities are posted and open on Grants.gov; the 11 closing soonest are shown. Refreshed 2026-12-21.
 
 | Closes | Number | Title | Agency | Opened | Notice |
 |---|---|---|---|---|---|

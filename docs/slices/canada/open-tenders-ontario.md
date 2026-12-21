@@ -4,7 +4,7 @@ description: "Open federal and public-sector tenders from Ontario buyers on Cana
 ---
 # Open Canadian government tenders from buyers in Ontario
 
-240 notices from buyers located in Ontario are open on CanadaBuys; the 25 newest are shown. Refreshed 2026-12-19.
+239 notices from buyers located in Ontario are open on CanadaBuys; the 25 newest are shown. Refreshed 2026-12-21.
 
 | Published | Title | Buyer | Closes | Notice |
 |---|---|---|---|---|

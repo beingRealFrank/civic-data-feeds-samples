@@ -4,7 +4,7 @@ description: "Open federal and public-sector tenders from New Brunswick buyers o
 ---
 # Open Canadian government tenders from buyers in New Brunswick
 
-1 notices from buyers located in New Brunswick are open on CanadaBuys; the 1 newest are shown. Refreshed 2026-12-19.
+1 notices from buyers located in New Brunswick are open on CanadaBuys; the 1 newest are shown. Refreshed 2026-12-21.
 
 | Published | Title | Buyer | Closes | Notice |
 |---|---|---|---|---|
