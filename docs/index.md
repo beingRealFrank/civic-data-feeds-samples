@@ -35,5 +35,6 @@ Weekly samples from four Apify Actors by Frank Gilroy. Last refreshed 2026-12-21
 - [All slices: EU IT tenders by country, US grants by agency, Canadian tenders by province, planned US batteries by state](slices/index.md)
 
 ## Notes
+- [This week in public data: 669 IT tenders in the EU, 33 new US grants](posts/2026-12-22-this-week-in-public-data.md)
 - [This week in public data: 748 IT tenders in the EU, 79 new Canadian notices](posts/2026-12-18-this-week-in-public-data.md)
 - [This week in public data: 884 IT tenders in the EU, 64 GW of planned US batteries](posts/2026-11-17-this-week-in-public-data.md)
